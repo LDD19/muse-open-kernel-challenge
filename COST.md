@@ -41,7 +41,8 @@
 | Sessions | 330 | 677 | 1,007 |
 | Output tokens | 50.5M | 75.8M | 126.3M |
 | All tokens (input + output + cache) | 8.79B | 12.71B | 21.49B |
-| Cost at API list price (not billed) | $4,695 | $6,124 | $10,819 |
+| Cost | $4,695 | $6,124 | $10,819 |
+
 
 ![Tokens by model](charts/tokens_by_model.png)
 
