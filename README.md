@@ -6,6 +6,7 @@ Best submission on each of the five kernel boards and on the serving track.
 |---|---|
 | Kernel track (closed 2026-11-05) | #55 on the final overall board |
 | Serving track (closed 2026-11-20) | #37 of 356 on the final board (top 10.4%), **3.0811x** stock SGLang on 8 x H200, lossless |
+| Total attempts | 5,295|
 
 ![hill climb, all boards](charts/overview.png)
 
@@ -44,6 +45,7 @@ One H200, each problem scored as speedup over the reference implementation.
 
 | | Count |
 |---|---|
+| Attempts | 3,108 |
 | Scored runs | 126 |
 | Judge checks | 160 |
 | Best rank held during the track | decode #30, attention #32, moe #47, bf16 #25, prefill #23 |
@@ -91,7 +93,11 @@ A patch to SGLang for Muse Spark Open 816B-A42B NVFP4 with the DFlash2 drafter, 
 | 11-18 | 3.0221 |
 | 11-19 | **3.0811** |
 
-9 scored runs and 25 checks.
+| | Count |
+|---|---|
+| Attempts | 2,187 |
+| Scored runs | 9 |
+| Judge checks | 25 |
 
 ### What the patch does
 
