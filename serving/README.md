@@ -2,7 +2,7 @@
 
 | Metric | Value |
 |---|---|
-| Final rank | **#37 of 356** (top 10.4%) on the final board, 2026-11-28 |
+| Final rank | **#28 of 356** (top 7.9%) on the final board, 2026-11-28 |
 | Final score | **3.0811x** stock SGLang (1 / 4 / 16 / 32 users: 3.106 / 3.094 / 3.099 / 3.027x) |
 | Scored runs / checks | 9 / 25 (1 check timed out on the judge side) |
 | Base | SGLang `297e54fd`, Muse Spark Open 816B-A42B NVFP4 + DFlash2 drafter |
